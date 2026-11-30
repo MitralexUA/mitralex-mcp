@@ -1,6 +1,6 @@
 # Mitralex MCP tools
 
-All 12 tools are read-only. Every result includes a Mitralex link (`mitralex_url`) that opens the exact article, paragraph or document it relies on. Dates use the format `YYYY-MM-DD`.
+All 12 tools are read-only. Every result includes a Mitralex link (`mitralex_url`) to the exact article, paragraph or document it relies on (opens in the Mitralex app, sign-in required), plus official details such as act number, case number, court and date. Dates use the format `YYYY-MM-DD`.
 
 Recommended order of use: find a document or decision with a search tool, then read it with the matching `get` or `lookup` tool.
 

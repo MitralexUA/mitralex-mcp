@@ -65,7 +65,7 @@ See [examples/prompts.md](examples/prompts.md) for typical requests of Ukrainian
 
 ## How answers cite sources
 
-Every result carries a link to Mitralex that opens the exact article of a law in the right version, the paragraph of a court decision or the tax consultation it relies on. Your assistant can quote and link the source, so a lawyer can check it in one click.
+Every result carries a link to the source in Mitralex: the exact article of a law in the right version, the paragraph of a court decision or the tax consultation it relies on. Your assistant can quote the source and give the link, so a lawyer with a Mitralex account can check it in one click. Results also carry the official details (act number, case number, court and date) to find the same document in official registers.
 
 ## Data handling
 
