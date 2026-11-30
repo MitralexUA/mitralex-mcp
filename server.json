@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.MitralexUA/mitralex",
+  "title": "Mitralex: Ukrainian Legal AI Platform",
+  "description": "Ukrainian legal AI platform: legislation by date, case law, Supreme Court positions, tax rulings",
+  "version": "1.0.0",
+  "websiteUrl": "https://www.mitralex.com/uk/mcp/",
+  "repository": {
+    "url": "https://github.com/MitralexUA/mitralex-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://www.mitralex.com/favicons/favicon-192x192.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "192x192"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.mitralex.com/mcp"
+    }
+  ]
+}
