@@ -1,13 +1,13 @@
 # Mitralex MCP
 
-Mitralex is a Ukrainian legal AI platform: legislation as in force on any date, case law, Supreme Court legal positions and tax rulings, with verifiable primary sources, in its own app, Claude and ChatGPT.
+Mitralex is a Ukrainian legal AI platform: legislation as in force on any date, case law, Supreme Court legal positions, tax rulings, company records and construction standards, with verifiable primary sources, in its own app, Claude and ChatGPT.
 
 Connect Claude, ChatGPT or any remote MCP client to Mitralex and get answers that cite primary sources: the text of a law in the version that applied on a given date, the status of a Supreme Court legal position, a court decision found by number or by wording, or an official tax consultation.
 
 - **Server:** `https://mcp.mitralex.com/mcp`
 - **Transport:** Streamable HTTP
 - **Sign-in:** OAuth with a Mitralex account
-- **Access:** read-only, 12 tools
+- **Access:** read-only. One exception: refreshing a company card from the state register can cost credits and runs only after the user agrees to the price.
 - **Website:** https://www.mitralex.com/uk/mcp/ (setup guide with video, in Ukrainian)
 
 [Українською](README.uk.md)
@@ -16,12 +16,14 @@ Connect Claude, ChatGPT or any remote MCP client to Mitralex and get answers tha
 
 | Source | Coverage |
 |---|---|
-| Legislation | 300,000+ Ukrainian laws, codes and secondary acts from the official source, with current, historical and published future versions. Read any norm as it stood on the date of a contract or a tax period. |
+| Legislation | 300,000+ Ukrainian laws, codes and secondary acts from the official source, with current, historical and published future versions. Read any norm as it stood on the date of a contract or a tax period. Files attached to acts (forms, tables, lists, texts of international treaties) can be read and searched. |
 | Supreme Court legal positions | 80,000+ positions extracted from about 300,000 Supreme Court rulings since 2018. Each is marked current, clarified or departed from, and linked to the rulings that changed it. |
 | Court decisions | 138M+ decisions of all Ukrainian courts and instances since 2006 from the Unified State Register of Court Decisions. Full-text search since 2018, case lookup by number. |
 | Tax guidance | 47,000+ individual tax consultations (the full State Tax Service register) and 17,000+ answers of its public tax knowledge base (ZIR), each with a status. |
+| Companies and sole proprietors | Records of companies and sole proprietors (FOP) from the Unified State Register (ЄДР): status, address, managers, founders, beneficial owners. Search by name, person's name or registration code, and find the companies where a person or a company is a founder, beneficial owner or manager. |
+| Construction standards | Ukrainian building codes and standards ДБН, ДСТУ, ДСТУ-Н and СНиП with their status. Search by code, title or words in the text, read by section. |
 
-Data is updated daily.
+Data is updated daily. Company cards show the date of their data and can be refreshed from the register on request.
 
 ## Connect
 
@@ -57,7 +59,7 @@ Point the client to `https://mcp.mitralex.com/mcp`. The client must support remo
 
 ## Tools
 
-12 read-only tools for legislation, court decisions, Supreme Court rulings and tax guidance. See [docs/tools.md](docs/tools.md).
+Read-only tools for legislation, court decisions, Supreme Court rulings, tax guidance, company records and construction standards. New tools are added as Mitralex adds data: your assistant always receives the current list from the server. See [docs/tools.md](docs/tools.md).
 
 ## Example requests
 
@@ -70,7 +72,7 @@ Every result carries a link to the source in Mitralex: the exact article of a la
 ## Data handling
 
 - Files you upload to Claude or ChatGPT stay in the assistant. Mitralex receives only the search queries the assistant sends to the tools.
-- The connector is read-only: it cannot change anything in your account or in the data.
+- The connector reads data and does not change it. The only action that affects your account is a refresh of a company card from the state register: it can cost credits, and the assistant asks you to agree to the price first.
 - Hosting: Microsoft Azure data centers in the European Union. Encryption: AES-256 at rest, TLS 1.2+ in transit.
 - Details: [privacy policy](https://www.mitralex.com/en/privacy/) and [terms of use](https://www.mitralex.com/en/terms/).
 

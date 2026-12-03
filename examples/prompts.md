@@ -38,6 +38,28 @@ Typical requests of Ukrainian lawyers and accountants. Ask in Ukrainian, Russian
 
 *Find current 2026 individual tax consultations on sole proprietors under the simplified tax system and the military levy.*
 
+## Companies and sole proprietors
+
+> Знайди компанію за кодом ЄДРПОУ і покажи її стан, керівника, засновників і кінцевих бенефіціарів.
+
+*Find a company by its registration code and show its status, manager, founders and beneficial owners.*
+
+> У яких компаніях ця людина є засновником або керівником?
+
+*In which companies is this person a founder or a manager?*
+
+## Construction standards
+
+> Які вимоги до ширини евакуаційних виходів встановлюють чинні ДБН?
+
+*What do the building codes in force require for the width of emergency exits?*
+
+## Annexes to legal acts
+
+> Знайди форму заяви в додатку до цього наказу і покажи її текст.
+
+*Find the application form in the annex to this order and show its text.*
+
 ## Your documents with Mitralex sources
 
 > Перевір цей договір оренди на відповідність чинному Цивільному кодексу і знайди практику ВС щодо дострокового розірвання.
